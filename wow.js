@@ -59,7 +59,7 @@ document.querySelectorAll('.stat-row strong').forEach(el=>{
 });
 
 /* ---------- marquee ---------- */
-const items = ['MidJourney','Veo','Kling 3.0','Seedance 2.0','Higgsfield','Nano Banana 2','Adobe Firefly','ElevenLabs','Claude','Photoshop','Illustrator','InDesign','Premiere Pro','After Effects','CapCut','GA4','Power BI'];
+const items = ['MidJourney','Veo','Kling','Seedance','Runway','Higgsfield','Nano Banana','Adobe Firefly','ElevenLabs','Claude','ChatGPT','Cursor','n8n','Photoshop','Illustrator','InDesign','Premiere Pro','After Effects','CapCut','DaVinci Resolve','GA4','Power BI'];
 const hero = document.querySelector('.hero');
 if(hero){
   const m = document.createElement('div'); m.className='marq'; m.setAttribute('aria-hidden','true');

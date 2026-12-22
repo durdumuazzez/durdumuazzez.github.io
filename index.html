@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Muazzez Durdu — Brand Strategist · Digital Marketing & AI · Social Media Management</title>
-<meta name="description" content="Muazzez Durdu — Cologne-based Brand Strategist, Digital Marketing & AI and Social Media Management specialist. Creative Producer focused on consumer insight and AI-driven content production.">
+<title>Muazzez Durdu — Brand Strategist · Creative Producer · AI Content &amp; Automation</title>
+<meta name="description" content="Muazzez Durdu — Cologne-based Brand Strategist and Creative Producer. AI content and automation, social media and consumer insight, AI-driven content production.">
 <link rel="canonical" href="https://muazzezdurdu.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Muazzez Durdu">
 <meta property="og:url" content="https://muazzezdurdu.com/">
-<meta property="og:title" content="Muazzez Durdu – Creative Producer &amp; Brand Strategist">
-<meta property="og:description" content="Cologne-based creative producer and brand strategist. Consumer insight, AI-driven content production and social media management.">
+<meta property="og:title" content="Muazzez Durdu — Brand Strategist · Creative Producer · AI Content &amp; Automation">
+<meta property="og:description" content="Cologne-based Brand Strategist and Creative Producer. AI content and automation, social media and consumer insight, AI-driven content production.">
 <meta property="og:image" content="https://muazzezdurdu.com/images/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Muazzez Durdu – Creative Producer &amp; Brand Strategist, Cologne">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Muazzez Durdu – Creative Producer &amp; Brand Strategist">
-<meta name="twitter:description" content="Cologne-based creative producer and brand strategist. Consumer insight, AI-driven content production and social media management.">
+<meta name="twitter:title" content="Muazzez Durdu — Brand Strategist · Creative Producer · AI Content &amp; Automation">
+<meta name="twitter:description" content="Cologne-based Brand Strategist and Creative Producer. AI content and automation, social media and consumer insight, AI-driven content production.">
 <meta name="twitter:image" content="https://muazzezdurdu.com/images/og-image.jpg">
 <meta name="twitter:image:alt" content="Muazzez Durdu – Creative Producer &amp; Brand Strategist, Cologne">
 <script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
@@ -913,6 +913,35 @@
   .project-link{display:inline-block;margin-top:16px;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--gold-soft);padding-bottom:3px;transition:color .2s,border-color .2s;}
   .project-link:hover{color:#f0d98a;border-color:var(--gold);}
   .project-links{display:flex;flex-wrap:wrap;gap:0 22px;}
+
+  /* CERTIFICATIONS: featured + collapsible list */
+  .cert-toggle-row{display:flex;justify-content:center;margin-top:32px;}
+  #certToggle{background:transparent;font-family:var(--sans);cursor:pointer;}
+  #certMore .badge-category-label{margin:32px 0 14px;}
+  .cert-mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  .cert-mini{display:flex;gap:14px;align-items:flex-start;padding:14px;border:1px solid var(--line);background:var(--bg-soft);min-width:0;}
+  .cert-mini .cert-thumb{flex:0 0 76px;margin:0;}
+  .cert-mini-body{min-width:0;}
+  .cert-mini .cert-issuer{font-size:9.5px;letter-spacing:1.4px;margin-bottom:5px;line-height:1.5;}
+  .cert-mini .cert-title{font-size:13.5px;margin-bottom:3px;overflow-wrap:anywhere;}
+  .cert-mini .cert-meta{font-size:11.5px;margin:0;}
+  .cert-mini .cert-link{display:inline-block;margin-top:6px;padding:0;border:0;font-size:10.5px;}
+  @media (max-width:900px){ .cert-mini-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:640px){
+    .cert-mini-grid{grid-template-columns:1fr;gap:8px;}
+    .cert-mini{padding:10px;}
+    .cert-grid.cert-featured{grid-template-columns:1fr 1fr;gap:10px;}
+    .cert-featured .cert-card{padding:10px;}
+    .cert-featured .cert-thumb{margin-bottom:10px;}
+    .cert-featured .cert-issuer{font-size:9px;letter-spacing:1.2px;margin-bottom:6px;}
+    .cert-featured .cert-title{font-size:13px;margin-bottom:6px;overflow-wrap:anywhere;}
+    .cert-featured .cert-meta{font-size:11px;margin-bottom:8px;}
+    .cert-featured .cert-link{padding-top:8px;font-size:10px;}
+  }
+  /* inline links in hero and experience text */
+  .hero-sub a,.xp-item li a{color:var(--gold);border-bottom:1px solid var(--gold-soft);}
+  .hero-sub a:hover,.xp-item li a:hover{border-color:var(--gold);}
+  .project-media.has-image.plain::after{background:none;}
 </style>
 <link rel="stylesheet" href="wow.css">
 </head>
@@ -945,13 +974,14 @@
     <div class="container hero-grid">
       <div class="hero-inner">
         <div class="eyebrow">Cologne, Germany</div>
-        <h1>BRAND STRATEGIST · DIGITAL MARKETING &amp; AI · SOCIAL MEDIA MANAGEMENT</h1>
-        <p class="hero-subtitle">Creative Producer <span>|</span> Consumer Insight &amp; AI-Driven Content Production</p>
+        <h1>BRAND STRATEGIST · CREATIVE PRODUCER · AI CONTENT &amp; AUTOMATION</h1>
+        <p class="hero-subtitle">Social Media &amp; Consumer Insight <span>|</span> AI-Driven Content Production</p>
         <p class="hero-sub">
           I'm a Cologne-based strategist and creative producer combining a B.Sc. in Business
           Administration with self-directed brand strategy work — 28 case studies in consumer
           insight and positioning — and hands-on Generative AI production for luxury and
-          lifestyle brands.
+          lifestyle brands. I also build my own tools and sites with Claude Code, including
+          <a href="https://getpopli.com" target="_blank" rel="noopener">Popli</a>, an AI assistant for Google review replies.
         </p>
         <div class="hero-actions">
           <a href="#strategy" class="btn btn-primary">View Strategy Work</a>
@@ -1028,6 +1058,16 @@
       <h2 class="section-title reveal">Where I've worked.</h2>
       <div class="xp-grid">
         <div class="xp-list reveal">
+          <div class="xp-item">
+            <div class="xp-date">Jan 2025 – Present</div>
+            <h3>AI Product &amp; Automation Builder (Independent Projects)</h3>
+            <div class="xp-org">Independent</div>
+            <ul>
+              <li>Build websites and apps with Claude Code; muazzezdurdu.com is live via GitHub.</li>
+              <li>Popli (<a href="https://getpopli.com" target="_blank" rel="noopener">getpopli.com</a>): an AI assistant that drafts replies to Google reviews for local businesses, covering product, interface and automation. Now in free trials with the first businesses in Cologne.</li>
+              <li>Stack: GitHub, Vercel, Neon, Apify, n8n and AI APIs. Agent workflows automate research, captions and content repurposing.</li>
+            </ul>
+          </div>
           <div class="xp-item">
             <div class="xp-date">2023 – Present</div>
             <h3>Creative Producer &amp; AI Content Specialist</h3>
@@ -1225,14 +1265,13 @@
         completed alongside self-directed project work.
       </p>
 
-<div class="badge-category-label reveal" style="margin-top:40px;">Brand &amp; Marketing Strategy</div>
-      <div class="cert-grid reveal">
+<div class="cert-grid cert-featured reveal">
 
         <div class="cert-card">
-          <a class="cert-thumb" href="images/certs/lvmh-operations.jpg" data-alt="Certificate: INSIDE LVMH Certificate (Creation &amp; Branding, Operations &amp; Supply Chain)" aria-label="View certificate: INSIDE LVMH Certificate (Creation &amp; Branding, Operations &amp; Supply Chain)"><img src="images/certs/lvmh-operations.jpg" alt="Certificate: INSIDE LVMH Certificate (Creation &amp; Branding, Operations &amp; Supply Chain)" width="1000" height="693" loading="lazy"></a>
-          <div class="cert-issuer">LVMH · Nov 2026</div>
-          <div class="cert-title">INSIDE LVMH Certificate</div>
-          <div class="cert-meta">Specialization: Creation &amp; Branding, Operations &amp; Supply Chain</div>
+          <a class="cert-thumb" href="images/certs/brandstorm.jpg" data-alt="Certificate: L'Oréal Brandstorm 2026 Certificate of Recognition" aria-label="View certificate: L'Oréal Brandstorm 2026 Certificate of Recognition"><img src="images/certs/brandstorm.jpg" alt="Certificate: L'Oréal Brandstorm 2026 Certificate of Recognition" width="1000" height="563" loading="lazy"></a>
+          <div class="cert-issuer">L'Oréal Brandstorm 2026</div>
+          <div class="cert-title">Certificate of Recognition</div>
+          <div class="cert-meta">In recognition of participation in L'Oréal Brandstorm 2026</div>
         </div>
 
         <div class="cert-card">
@@ -1243,78 +1282,41 @@
         </div>
 
         <div class="cert-card">
-          <a class="cert-thumb" href="images/certs/brandstorm.jpg" data-alt="Certificate: L'Oréal Brandstorm 2026 Certificate of Recognition" aria-label="View certificate: L'Oréal Brandstorm 2026 Certificate of Recognition"><img src="images/certs/brandstorm.jpg" alt="Certificate: L'Oréal Brandstorm 2026 Certificate of Recognition" width="1000" height="563" loading="lazy"></a>
-          <div class="cert-issuer">L'Oréal Brandstorm 2026</div>
-          <div class="cert-title">Certificate of Recognition</div>
-          <div class="cert-meta">In recognition of participation in L'Oréal Brandstorm 2026</div>
+          <a class="cert-thumb" href="images/certs/lvmh-operations.jpg" data-alt="Certificate: INSIDE LVMH Certificate (Creation &amp; Branding, Operations &amp; Supply Chain)" aria-label="View certificate: INSIDE LVMH Certificate (Creation &amp; Branding, Operations &amp; Supply Chain)"><img src="images/certs/lvmh-operations.jpg" alt="Certificate: INSIDE LVMH Certificate (Creation &amp; Branding, Operations &amp; Supply Chain)" width="1000" height="693" loading="lazy"></a>
+          <div class="cert-issuer">LVMH · Nov 2026</div>
+          <div class="cert-title">INSIDE LVMH Certificate</div>
+          <div class="cert-meta">Specialization: Creation &amp; Branding, Operations &amp; Supply Chain</div>
         </div>
 
         <div class="cert-card">
           <a class="cert-thumb" href="images/certs/bocconi.jpg" data-alt="Certificate: Management of Fashion and Luxury Companies" aria-label="View certificate: Management of Fashion and Luxury Companies"><img src="images/certs/bocconi.jpg" alt="Certificate: Management of Fashion and Luxury Companies" width="1000" height="775" loading="lazy"></a>
-          <div class="cert-issuer">SDA Bocconi</div>
+          <div class="cert-issuer">SDA Bocconi · Aug 2026</div>
           <div class="cert-title">Management of Fashion and Luxury Companies</div>
-          <div class="cert-meta">Università Bocconi · via Coursera<br>Aug 2026</div>
+          <div class="cert-meta">Università Bocconi · Coursera</div>
           <a class="cert-link" href="https://coursera.org/verify/QZTBUML4OC1J" target="_blank" rel="noopener">Verify <span class="arrow">&#8599;</span></a>
         </div>
 
         <div class="cert-card">
           <a class="cert-thumb" href="images/certs/illinois.jpg" data-alt="Certificate: Global Marketing: Building Iconic Brands" aria-label="View certificate: Global Marketing: Building Iconic Brands"><img src="images/certs/illinois.jpg" alt="Certificate: Global Marketing: Building Iconic Brands" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">University of Illinois</div>
+          <div class="cert-issuer">University of Illinois · Aug 2026</div>
           <div class="cert-title">Global Marketing: Building Iconic Brands</div>
-          <div class="cert-meta">Gies College of Business · via Coursera<br>Aug 2026</div>
+          <div class="cert-meta">Gies College of Business · Coursera</div>
           <a class="cert-link" href="https://coursera.org/verify/ZNOMXK3QG6TL" target="_blank" rel="noopener">Verify <span class="arrow">&#8599;</span></a>
         </div>
 
         <div class="cert-card">
           <a class="cert-thumb" href="images/certs/london.jpg" data-alt="Certificate: Brand Management: Aligning Business, Brand and Behaviour" aria-label="View certificate: Brand Management: Aligning Business, Brand and Behaviour"><img src="images/certs/london.jpg" alt="Certificate: Brand Management: Aligning Business, Brand and Behaviour" width="1000" height="775" loading="lazy"></a>
-          <div class="cert-issuer">University of London</div>
+          <div class="cert-issuer">University of London · Aug 2026</div>
           <div class="cert-title">Brand Management: Aligning Business, Brand and Behaviour</div>
-          <div class="cert-meta">London Business School · via Coursera<br>Aug 2026</div>
+          <div class="cert-meta">London Business School · Coursera</div>
           <a class="cert-link" href="https://coursera.org/verify/BO0X2WHVJ9C6" target="_blank" rel="noopener">Verify <span class="arrow">&#8599;</span></a>
         </div>
 
         <div class="cert-card">
-          <a class="cert-thumb" href="images/certs/hootsuite.jpg" data-alt="Certificate: Social Media Marketing Professional Certificate" aria-label="View certificate: Social Media Marketing Professional Certificate"><img src="images/certs/hootsuite.jpg" alt="Certificate: Social Media Marketing Professional Certificate" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">LinkedIn Learning · May 2026</div>
-          <div class="cert-title">Social Media Marketing Professional Certificate</div>
-          <div class="cert-meta">Hootsuite</div>
-        </div>
-
-      </div>
-
-      <div class="badge-category-label reveal">Digital Marketing &amp; Social Media</div>
-      <div class="cert-grid reveal">
-
-        <div class="cert-card">
-          <a class="cert-thumb" href="images/certs/meta-smm.jpg" data-alt="Certificate: Social Media Management" aria-label="View certificate: Social Media Management"><img src="images/certs/meta-smm.jpg" alt="Certificate: Social Media Management" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">Meta</div>
-          <div class="cert-title">Social Media Management</div>
-          <div class="cert-meta">Meta · via Coursera<br>Aug 2026</div>
-          <a class="cert-link" href="https://coursera.org/verify/AT7XC26VRSU8" target="_blank" rel="noopener">Verify <span class="arrow">&#8599;</span></a>
-        </div>
-
-        <div class="cert-card">
-          <a class="cert-thumb" href="images/certs/meta-measure.jpg" data-alt="Certificate: Measure and Optimize Social Media Marketing Campaigns" aria-label="View certificate: Measure and Optimize Social Media Marketing Campaigns"><img src="images/certs/meta-measure.jpg" alt="Certificate: Measure and Optimize Social Media Marketing Campaigns" width="1000" height="774" loading="lazy"></a>
-          <div class="cert-issuer">Meta</div>
-          <div class="cert-title">Measure and Optimize Social Media Marketing Campaigns</div>
-          <div class="cert-meta">Meta · via Coursera<br>Aug 2026</div>
-          <a class="cert-link" href="https://coursera.org/verify/SFE84VEA5NT2" target="_blank" rel="noopener">Verify <span class="arrow">&#8599;</span></a>
-        </div>
-
-        <div class="cert-card">
-          <a class="cert-thumb" href="images/certs/meta-ads.jpg" data-alt="Certificate: Advertising with Meta" aria-label="View certificate: Advertising with Meta"><img src="images/certs/meta-ads.jpg" alt="Certificate: Advertising with Meta" width="1000" height="774" loading="lazy"></a>
-          <div class="cert-issuer">Meta</div>
-          <div class="cert-title">Advertising with Meta</div>
-          <div class="cert-meta">Meta · via Coursera<br>Aug 2026</div>
-          <a class="cert-link" href="https://coursera.org/verify/J79BL1T2DTJ9" target="_blank" rel="noopener">Verify <span class="arrow">&#8599;</span></a>
-        </div>
-
-        <div class="cert-card">
-          <a class="cert-thumb" href="images/certs/meta-smm-v2.jpg" data-alt="Certificate: Social Media Marketing Professional Certificate (v.2)" aria-label="View certificate: Social Media Marketing Professional Certificate (v.2)"><img src="images/certs/meta-smm-v2.jpg" alt="Certificate: Social Media Marketing Professional Certificate (v.2)" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">Meta · Aug 2026</div>
-          <div class="cert-title">Social Media Marketing Professional Certificate (v.2)</div>
-          <div class="cert-meta">via Coursera</div>
-          <a class="cert-link" href="https://www.credly.com/go/Q1tqin2T" target="_blank" rel="noopener">Verify <span class="arrow">&#8599;</span></a>
+          <a class="cert-thumb" href="images/certs/adobe-genai.jpg" data-alt="Certificate: Essential Skills in Generative AI for Creatives" aria-label="View certificate: Essential Skills in Generative AI for Creatives"><img src="images/certs/adobe-genai.jpg" alt="Certificate: Essential Skills in Generative AI for Creatives" width="1000" height="773" loading="lazy"></a>
+          <div class="cert-issuer">LinkedIn Learning · Jun 2026</div>
+          <div class="cert-title">Essential Skills in Generative AI for Creatives</div>
+          <div class="cert-meta">Adobe</div>
         </div>
 
         <div class="cert-card">
@@ -1325,130 +1327,211 @@
           <a class="cert-link" href="https://certopus.com/c/bdb5ea95ba604428a60959226b41a297" target="_blank" rel="noopener">Verify <span class="arrow">&#8599;</span></a>
         </div>
 
-        <div class="cert-card">
+      </div>
+
+      <div class="cert-toggle-row">
+        <button type="button" class="btn btn-ghost" id="certToggle" aria-expanded="false" aria-controls="certMore">Show all certificates</button>
+      </div>
+
+      <div id="certMore" hidden>
+      <div class="badge-category-label">Brand &amp; Marketing Strategy</div>
+      <div class="cert-mini-grid">
+
+        <div class="cert-mini">
+          <a class="cert-thumb" href="images/certs/hootsuite.jpg" data-alt="Certificate: Social Media Marketing Professional Certificate" aria-label="View certificate: Social Media Marketing Professional Certificate"><img src="images/certs/hootsuite.jpg" alt="Certificate: Social Media Marketing Professional Certificate" width="1000" height="773" loading="lazy"></a>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">LinkedIn Learning · May 2026</div>
+            <div class="cert-title">Social Media Marketing Professional Certificate</div>
+            <div class="cert-meta">Hootsuite</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="badge-category-label">Digital Marketing &amp; Social Media</div>
+      <div class="cert-mini-grid">
+
+        <div class="cert-mini">
+          <a class="cert-thumb" href="images/certs/meta-smm.jpg" data-alt="Certificate: Social Media Management" aria-label="View certificate: Social Media Management"><img src="images/certs/meta-smm.jpg" alt="Certificate: Social Media Management" width="1000" height="773" loading="lazy"></a>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">Meta · Aug 2026</div>
+            <div class="cert-title">Social Media Management</div>
+            <div class="cert-meta">Coursera</div>
+            <a class="cert-link" href="https://coursera.org/verify/AT7XC26VRSU8" target="_blank" rel="noopener">Verify <span class="arrow">&#8599;</span></a>
+          </div>
+        </div>
+
+        <div class="cert-mini">
+          <a class="cert-thumb" href="images/certs/meta-measure.jpg" data-alt="Certificate: Measure and Optimize Social Media Marketing Campaigns" aria-label="View certificate: Measure and Optimize Social Media Marketing Campaigns"><img src="images/certs/meta-measure.jpg" alt="Certificate: Measure and Optimize Social Media Marketing Campaigns" width="1000" height="774" loading="lazy"></a>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">Meta · Aug 2026</div>
+            <div class="cert-title">Measure and Optimize Social Media Marketing Campaigns</div>
+            <div class="cert-meta">Coursera</div>
+            <a class="cert-link" href="https://coursera.org/verify/SFE84VEA5NT2" target="_blank" rel="noopener">Verify <span class="arrow">&#8599;</span></a>
+          </div>
+        </div>
+
+        <div class="cert-mini">
+          <a class="cert-thumb" href="images/certs/meta-ads.jpg" data-alt="Certificate: Advertising with Meta" aria-label="View certificate: Advertising with Meta"><img src="images/certs/meta-ads.jpg" alt="Certificate: Advertising with Meta" width="1000" height="774" loading="lazy"></a>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">Meta · Aug 2026</div>
+            <div class="cert-title">Advertising with Meta</div>
+            <div class="cert-meta">Coursera</div>
+            <a class="cert-link" href="https://coursera.org/verify/J79BL1T2DTJ9" target="_blank" rel="noopener">Verify <span class="arrow">&#8599;</span></a>
+          </div>
+        </div>
+
+        <div class="cert-mini">
+          <a class="cert-thumb" href="images/certs/meta-smm-v2.jpg" data-alt="Certificate: Social Media Marketing Professional Certificate (v.2)" aria-label="View certificate: Social Media Marketing Professional Certificate (v.2)"><img src="images/certs/meta-smm-v2.jpg" alt="Certificate: Social Media Marketing Professional Certificate (v.2)" width="1000" height="773" loading="lazy"></a>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">Meta · Aug 2026</div>
+            <div class="cert-title">Social Media Marketing Professional Certificate (v.2)</div>
+            <div class="cert-meta">Coursera</div>
+            <a class="cert-link" href="https://www.credly.com/go/Q1tqin2T" target="_blank" rel="noopener">Verify <span class="arrow">&#8599;</span></a>
+          </div>
+        </div>
+
+        <div class="cert-mini">
           <a class="cert-thumb" href="images/certs/googleads.jpg" data-alt="Certificate: Google Ads Apps Certification" aria-label="View certificate: Google Ads Apps Certification"><img src="images/certs/googleads.jpg" alt="Certificate: Google Ads Apps Certification" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">Google · Dec 2025</div>
-          <div class="cert-title">Google Ads Apps Certification</div>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">Google · Dec 2025</div>
+            <div class="cert-title">Google Ads Apps Certification</div>
+          </div>
         </div>
 
-        <div class="cert-card">
+        <div class="cert-mini">
           <a class="cert-thumb" href="images/certs/li-smm-foundations.jpg" data-alt="Certificate: Social Media Marketing Foundations" aria-label="View certificate: Social Media Marketing Foundations"><img src="images/certs/li-smm-foundations.jpg" alt="Certificate: Social Media Marketing Foundations" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">LinkedIn Learning · May 2026</div>
-          <div class="cert-title">Social Media Marketing Foundations</div>
-          <div class="cert-meta">1 h 16 min</div>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">LinkedIn Learning · May 2026</div>
+            <div class="cert-title">Social Media Marketing Foundations</div>
+            <div class="cert-meta">1 h 16 min</div>
+          </div>
         </div>
 
-        <div class="cert-card">
+        <div class="cert-mini">
           <a class="cert-thumb" href="images/certs/li-copywriting.jpg" data-alt="Certificate: Marketing: Copywriting for Social Media" aria-label="View certificate: Marketing: Copywriting for Social Media"><img src="images/certs/li-copywriting.jpg" alt="Certificate: Marketing: Copywriting for Social Media" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">LinkedIn Learning · May 2026</div>
-          <div class="cert-title">Marketing: Copywriting for Social Media</div>
-          <div class="cert-meta">53 min</div>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">LinkedIn Learning · May 2026</div>
+            <div class="cert-title">Marketing: Copywriting for Social Media</div>
+            <div class="cert-meta">53 min</div>
+          </div>
         </div>
 
-        <div class="cert-card">
+        <div class="cert-mini">
           <a class="cert-thumb" href="images/certs/li-storytelling.jpg" data-alt="Certificate: Marketing: How to Use High-Impact Storytelling" aria-label="View certificate: Marketing: How to Use High-Impact Storytelling"><img src="images/certs/li-storytelling.jpg" alt="Certificate: Marketing: How to Use High-Impact Storytelling" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">LinkedIn Learning · May 2026</div>
-          <div class="cert-title">Marketing: How to Use High-Impact Storytelling</div>
-          <div class="cert-meta">PMI Registered Education Provider</div>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">LinkedIn Learning · May 2026</div>
+            <div class="cert-title">Marketing: How to Use High-Impact Storytelling</div>
+          </div>
         </div>
 
       </div>
 
-      <div class="badge-category-label reveal">Adobe Creative Cloud</div>
-      <div class="cert-grid reveal">
+      <div class="badge-category-label">Adobe Creative Cloud</div>
+      <div class="cert-mini-grid">
 
-        <div class="cert-card">
+        <div class="cert-mini">
           <a class="cert-thumb" href="images/certs/illustrator.jpg" data-alt="Certificate: Essential Skills in Adobe Illustrator" aria-label="View certificate: Essential Skills in Adobe Illustrator"><img src="images/certs/illustrator.jpg" alt="Certificate: Essential Skills in Adobe Illustrator" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">LinkedIn Learning · Jun 2026</div>
-          <div class="cert-title">Essential Skills in Adobe Illustrator</div>
-          <div class="cert-meta">Adobe · 2025 Professional Certificate</div>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">LinkedIn Learning · Jun 2026</div>
+            <div class="cert-title">Essential Skills in Adobe Illustrator</div>
+            <div class="cert-meta">Adobe · 2025 Professional Certificate</div>
+          </div>
         </div>
 
-        <div class="cert-card">
+        <div class="cert-mini">
           <a class="cert-thumb" href="images/certs/photoshop.jpg" data-alt="Certificate: Essential Skills in Adobe Photoshop" aria-label="View certificate: Essential Skills in Adobe Photoshop"><img src="images/certs/photoshop.jpg" alt="Certificate: Essential Skills in Adobe Photoshop" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">LinkedIn Learning · Jun 2026</div>
-          <div class="cert-title">Essential Skills in Adobe Photoshop</div>
-          <div class="cert-meta">Adobe · 2025 Professional Certificate</div>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">LinkedIn Learning · Jun 2026</div>
+            <div class="cert-title">Essential Skills in Adobe Photoshop</div>
+            <div class="cert-meta">Adobe · 2025 Professional Certificate</div>
+          </div>
         </div>
 
-        <div class="cert-card">
+        <div class="cert-mini">
           <a class="cert-thumb" href="images/certs/premiere.jpg" data-alt="Certificate: Essential Skills in Adobe Premiere Pro" aria-label="View certificate: Essential Skills in Adobe Premiere Pro"><img src="images/certs/premiere.jpg" alt="Certificate: Essential Skills in Adobe Premiere Pro" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">LinkedIn Learning · Jun 2026</div>
-          <div class="cert-title">Essential Skills in Adobe Premiere Pro</div>
-          <div class="cert-meta">Adobe · 2025 Professional Certificate</div>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">LinkedIn Learning · Jun 2026</div>
+            <div class="cert-title">Essential Skills in Adobe Premiere Pro</div>
+            <div class="cert-meta">Adobe · 2025 Professional Certificate</div>
+          </div>
         </div>
 
-        <div class="cert-card">
+        <div class="cert-mini">
           <a class="cert-thumb" href="images/certs/aftereffects.jpg" data-alt="Certificate: After Effects CC 2023 Essential Training" aria-label="View certificate: After Effects CC 2023 Essential Training"><img src="images/certs/aftereffects.jpg" alt="Certificate: After Effects CC 2023 Essential Training" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">LinkedIn Learning · Jun 2026</div>
-          <div class="cert-title">After Effects CC 2023 Essential Training</div>
-          <div class="cert-meta">Course completion</div>
-        </div>
-
-        <div class="cert-card">
-          <a class="cert-thumb" href="images/certs/adobe-genai.jpg" data-alt="Certificate: Essential Skills in Generative AI for Creatives" aria-label="View certificate: Essential Skills in Generative AI for Creatives"><img src="images/certs/adobe-genai.jpg" alt="Certificate: Essential Skills in Generative AI for Creatives" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">LinkedIn Learning · Jun 2026</div>
-          <div class="cert-title">Essential Skills in Generative AI for Creatives</div>
-          <div class="cert-meta">Adobe</div>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">LinkedIn Learning · Jun 2026</div>
+            <div class="cert-title">After Effects CC 2023 Essential Training</div>
+            <div class="cert-meta">Course completion</div>
+          </div>
         </div>
 
       </div>
 
-      <div class="badge-category-label reveal">Data, AI &amp; Technical</div>
-      <div class="cert-grid reveal">
+      <div class="badge-category-label">Data, AI &amp; Technical</div>
+      <div class="cert-mini-grid">
 
-        <div class="cert-card">
+        <div class="cert-mini">
           <a class="cert-thumb" href="images/certs/ga4.jpg" data-alt="Certificate: Google Analytics Certification" aria-label="View certificate: Google Analytics Certification"><img src="images/certs/ga4.jpg" alt="Certificate: Google Analytics Certification" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">Google · Dec 2025</div>
-          <div class="cert-title">Google Analytics Certification</div>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">Google · Dec 2025</div>
+            <div class="cert-title">Google Analytics Certification</div>
+          </div>
         </div>
 
-        <div class="cert-card">
-          <a class="cert-thumb" href="images/certs/genai-iuc.jpg" data-alt="Certificate: Üretken Yapay Zeka Eğitimi (Generative AI Training)" aria-label="View certificate: Üretken Yapay Zeka Eğitimi (Generative AI Training)"><img src="images/certs/genai-iuc.jpg" alt="Certificate: Üretken Yapay Zeka Eğitimi (Generative AI Training)" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">İstanbul Üniversitesi-Cerrahpaşa · Mar 2026</div>
-          <div class="cert-title">Üretken Yapay Zeka Eğitimi (Generative AI Training)</div>
-          <div class="cert-meta">with TALKTOWEB · 10 hours</div>
+        <div class="cert-mini">
+          <a class="cert-thumb" href="images/certs/genai-iuc.jpg" data-alt="Certificate: Generative AI Training (10 hours)" aria-label="View certificate: Generative AI Training (10 hours)"><img src="images/certs/genai-iuc.jpg" alt="Certificate: Generative AI Training (10 hours)" width="1000" height="773" loading="lazy"></a>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">İstanbul Üniversitesi-Cerrahpaşa · Mar 2026</div>
+            <div class="cert-title">Generative AI Training (10 hours)</div>
+            <div class="cert-meta">with TALKTOWEB</div>
+          </div>
         </div>
 
-        <div class="cert-card">
+        <div class="cert-mini">
           <a class="cert-thumb" href="images/certs/python.jpg" data-alt="Certificate: Programming with Python Professional Certificate" aria-label="View certificate: Programming with Python Professional Certificate"><img src="images/certs/python.jpg" alt="Certificate: Programming with Python Professional Certificate" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">LinkedIn Learning · Jun 2026</div>
-          <div class="cert-title">Programming with Python Professional Certificate</div>
-          <div class="cert-meta">OpenEDG Python Institute</div>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">LinkedIn Learning · Jun 2026</div>
+            <div class="cert-title">Programming with Python Professional Certificate</div>
+            <div class="cert-meta">OpenEDG Python Institute</div>
+          </div>
         </div>
 
-        <div class="cert-card">
-          <a class="cert-thumb" href="images/certs/pm-basics.jpg" data-alt="Certificate: Grundwissen Projektmanagement" aria-label="View certificate: Grundwissen Projektmanagement"><img src="images/certs/pm-basics.jpg" alt="Certificate: Grundwissen Projektmanagement" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">LinkedIn Learning · Feb 2026</div>
-          <div class="cert-title">Grundwissen Projektmanagement</div>
-          <div class="cert-meta">Microsoft</div>
+        <div class="cert-mini">
+          <a class="cert-thumb" href="images/certs/pm-basics.jpg" data-alt="Certificate: Project Management Fundamentals (Grundwissen Projektmanagement)" aria-label="View certificate: Project Management Fundamentals (Grundwissen Projektmanagement)"><img src="images/certs/pm-basics.jpg" alt="Certificate: Project Management Fundamentals (Grundwissen Projektmanagement)" width="1000" height="773" loading="lazy"></a>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">LinkedIn Learning · Feb 2026</div>
+            <div class="cert-title">Project Management Fundamentals (Grundwissen Projektmanagement)</div>
+            <div class="cert-meta">Microsoft</div>
+          </div>
         </div>
 
-        <div class="cert-card">
+        <div class="cert-mini">
           <a class="cert-thumb" href="images/certs/li-genai.jpg" data-alt="Certificate: What Is Generative AI?" aria-label="View certificate: What Is Generative AI?"><img src="images/certs/li-genai.jpg" alt="Certificate: What Is Generative AI?" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">LinkedIn Learning · May 2026</div>
-          <div class="cert-title">What Is Generative AI?</div>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">LinkedIn Learning · May 2026</div>
+            <div class="cert-title">What Is Generative AI?</div>
+          </div>
         </div>
 
-        <div class="cert-card">
+        <div class="cert-mini">
           <a class="cert-thumb" href="images/certs/pmi-genai.jpg" data-alt="Certificate: Generative AI Overview for Project Managers" aria-label="View certificate: Generative AI Overview for Project Managers"><img src="images/certs/pmi-genai.jpg" alt="Certificate: Generative AI Overview for Project Managers" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">PMI · Jul 2025</div>
-          <div class="cert-title">Generative AI Overview for Project Managers</div>
-          <div class="cert-meta">Certificate of course completion</div>
+          <div class="cert-mini-body">
+            <div class="cert-issuer">PMI · Jul 2025</div>
+            <div class="cert-title">Generative AI Overview for Project Managers</div>
+            <div class="cert-meta">Certificate of course completion</div>
+          </div>
         </div>
 
-        <div class="cert-card">
-          <a class="cert-thumb" href="images/certs/pmi-capm.jpg" data-alt="Certificate: CAPM Exam Prep Course" aria-label="View certificate: CAPM Exam Prep Course"><img src="images/certs/pmi-capm.jpg" alt="Certificate: CAPM Exam Prep Course" width="1000" height="773" loading="lazy"></a>
-          <div class="cert-issuer">PMI Authorized On-Demand · Aug 2025</div>
-          <div class="cert-title">CAPM® Exam Prep Course</div>
-          <div class="cert-meta">Course completion (exam prep course, not the CAPM certification)</div>
+        <div class="cert-mini">
+          <div class="cert-mini-body">
+            <div class="cert-issuer">Seminar · Feb 2026</div>
+            <div class="cert-title">Advanced Excel (Excel – Aufbaukurs)</div>
+            <div class="cert-meta">2-day seminar, Berlin · lookup functions, pivot tables, conditional formatting</div>
+          </div>
         </div>
 
-        <div class="cert-card">
-          <div class="cert-issuer">Seminar · Feb 2026</div>
-          <div class="cert-title">Excel – Aufbaukurs (Advanced Excel)</div>
-          <div class="cert-meta">2-day seminar, Berlin · lookup functions, pivot tables, conditional formatting</div>
-        </div>
+      </div>
 
       </div>
 
@@ -1609,8 +1692,8 @@
         </article>
 
         <article class="project-card reveal">
-          <div class="project-media has-image">
-            <img src="images/hook-analysis-card.jpg" alt="Hook analysis: four Instagram Reels with identical footage and different opening texts" loading="lazy" style="object-position:top;">
+          <div class="project-media has-image plain">
+            <img src="images/hook-card-likes.jpg" alt="Likes as a share of views for four opening hooks: A 2.7%, B 1.4%, C 0.5%, D 0.2%" loading="lazy">
             <span class="project-num">05</span>
           </div>
           <div class="project-body">
@@ -1741,8 +1824,8 @@
         </article>
 
         <article class="project-card reveal">
-          <div class="project-media has-image">
-            <img src="images/twosidesofeverywhere.png" alt="Two Sides of Everywhere — YouTube channel banner" loading="lazy">
+          <div class="project-media has-image plain">
+            <img src="images/twosides-cover.jpg" alt="Two Sides of Everywhere: Luxury. Local. Everything in between. Video covers for Paris, London, Vienna and Ibiza" loading="lazy">
             <span class="project-num">04</span>
           </div>
           <div class="project-body">
@@ -1865,6 +1948,14 @@
   }));
   lb.addEventListener('click', () => lb.classList.remove('open'));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+  const certToggle = document.getElementById('certToggle');
+  const certMore = document.getElementById('certMore');
+  certToggle.addEventListener('click', () => {
+    const open = certMore.hidden;
+    certMore.hidden = !open;
+    certToggle.setAttribute('aria-expanded', String(open));
+    certToggle.textContent = open ? 'Show fewer certificates' : 'Show all certificates';
+  });
 </script>
 
 <script type="module" src="hero3d.js"></script>
